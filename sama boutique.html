@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-green-200">
+    <div class="flex justify-between items-center bg-green-400 p-6 text-white">
+        <div>SAMA BOUTIQUE</div>
+        <div class="space-x-4">
+            <a href="">Accueil</a>
+            <a href="produits.html">Nos produits</a>
+            <a href="">Services</a>
+            <div class="relative inline-block p-1 bg-white text-green-400 rounded-full flex justify-center items-center">
+                <a href="connexion.html">Deconnexion</a>
+            </div>
+        </div>
+    </div>
+    <div class="flex justify-center items-center h-96 bg-gray-200 w-150 rounded-lg shadow-lg mx-auto mt-20">
+        <form action="">
+            <div class="grid grid-cols-2 gap-4">
+                <div>
+                    <label for="">libelle</label>
+                    <input class="block mt-3 bg-white p-1 w-60 rounded text-gray-500" type="text" name="libelle" id="libelle">
+                </div>
+                <div>
+                    <label for="">Prix</label>
+                    <input class="block mt-3 bg-white p-1 w-60 rounded text-gray-500" type="number" name="prix" id="prix">
+                </div>
+                <div>
+                    <label for="">Quantite de stock</label>
+                <input class="block mt-3 bg-white p-1 w-60 rounded text-gray-500" type="number" name="quantite_stock" id="quantite_stock">
+                </div>
+                <div>
+                    <label for="">Date d'expiration</label>
+                    <input class="block mt-3 bg-white p-1 w-60 rounded text-gray-500" type="date" name="date_expiration" id="date_expiration">
+                </div>
+                <div>
+                    <label for="">Photo</label>
+                    <input class="block mt-3 bg-white p-1 w-60 rounded text-gray-500" type="file" name="photo" id="photo">
+                </div>
+                <div>
+                    <label for="">Description</label>
+                    <input class="block mt-3 bg-white p-1 w-60 rounded text-gray-500" type="text" name="description" id="description">
+                </div>
+            </div>
+            <div>
+                    <button class="mt-4 bg-green-400 justify-center items-center ml-40 text-white p-2 w-40 rounded">Enregistrer</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
